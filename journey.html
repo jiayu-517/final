@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>應援統整</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      background-color: rgb(211, 223, 255);
+    }
+
+    td {
+      padding: 12px;
+      /* 給文字一點呼吸空間 */
+      text-align: left;
+      border-bottom: 2px solid #333;
+      /* 只顯示下框線 */
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light  fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="">
+        <img src="img/star_pink_center_cropped_tight.png" alt="Logo" class="d-inline-block align-text-top logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">關於本站</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              更多資訊
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="sup.html">行程</a></li>
+              <li><a class="dropdown-item" href="journey.html">應援統整</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled">關鍵字查詢</a>
+          </li>
+        </ul>
+        <form class="d-flex" onsubmit="event.preventDefault(); executeSearch();">
+          <input id="mySearchInput" class="form-control me-2" type="search" placeholder="輸入名字" aria-label="Search">
+          <button class="btn btn-outline-success" type="button" onclick="executeSearch()">搜尋</button>
+        </form>
+
+        <script>
+          function executeSearch() {
+            // 1. 取得輸入框的文字
+            const query = document.getElementById('mySearchInput').value;
+
+            if (query.trim() === "") {
+              alert("請輸入要搜尋的文字！");
+              return;
+            }
+
+            // 2. 使用 window.find 搜尋頁面文字
+            // 參數依序為：字串, 是否區分大小寫, 是否向後搜尋
+            const found = window.find(query);
+
+            if (!found) {
+              alert("在本頁面中找不到該內容。");
+            }
+          }
+        </script>
+      </div>
+    </div>
+  </nav>
+
+  <div class="ta">
+    <h1>線上應援 (購買應援物、投放廣告)</h1>
+    <table>
+      <tr>
+        <td>ig：某某某 六周年應援卡套 18:00 主頁賣貨便上架</td>
+      </tr>
+      <tr>
+        <td>ig：某某某 六周年應援禮包 19:00 主頁賣貨便上架</td>
+      </tr>
+      <tr>
+        <td>ig：某某某 六周年應援 21:00 主頁賣貨便上架</td>
+      </tr>
+      <tr>
+        <td>ig：某某某 六周年應援 21:00 主頁賣貨便上架</td>
+      </tr>
+
+    </table>
+    <h1>線下應援 (燈箱、大屏)</h1>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <div class="col">
+        <div class="card hover-card">
+          <img src="img/minquan west road.PNG" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">出道六周年燈箱</h5>
+            <p class="card-text">民權西路</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card hover-card">
+          <img src="img/songjiang.PNG" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">出道六周年燈箱</h5>
+            <p class="card-text">松江南京</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card hover-card">
+          <img src="img/tpilittlebigegg.PNG" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">出道六周年燈箱</h5>
+            <p class="card-text">台北小巨蛋</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card hover-card">
+          <img src="img/tpibusststion.PNG" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">出道六周年燈箱</h5>
+            <p class="card-text">台北轉運站</p>
+          </div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="card hover-card">
+          <img src="img/photo.PNG" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">拍貼機相框</h5>
+            <p class="card-text">Time Stop Photo 機台</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

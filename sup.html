@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>行程</title>
+  <link rel="shortcut icon" href="img/1766637275357.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      background-color: rgb(211, 223, 255);
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light  fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="">
+        <img src="img/star_pink_center_cropped_tight.png" alt="Logo" class="d-inline-block align-text-top logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">關於本站</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              更多資訊
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="sup.html">行程</a></li>
+              <li><a class="dropdown-item" href="journey.html">應援統整</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled">關鍵字查詢</a>
+          </li>
+        </ul>
+        <form class="d-flex" onsubmit="event.preventDefault(); executeSearch();">
+          <input id="mySearchInput" class="form-control me-2" type="search" placeholder="輸入名字" aria-label="Search">
+          <button class="btn btn-outline-success" type="button" onclick="executeSearch()">搜尋</button>
+        </form>
+
+        <script>
+          function executeSearch() {
+            // 1. 取得輸入框的文字
+            const query = document.getElementById('mySearchInput').value;
+
+            if (query.trim() === "") {
+              alert("請輸入要搜尋的文字！");
+              return;
+            }
+
+            // 2. 使用 window.find 搜尋頁面文字
+            // 參數依序為：字串, 是否區分大小寫, 是否向後搜尋
+            const found = window.find(query);
+
+            if (!found) {
+              alert("在本頁面中找不到該內容。");
+            }
+          }
+        </script>
+      </div>
+    </div>
+  </nav>
+  <div class="j">
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/1月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>6號 禮拜一 嚴浩翔EP 單曲《冬眠》0點上線</td>
+          </tr>
+          <tr>
+            <td>11號 禮拜六 2024微博之夜直播 微博</td>
+          </tr>
+          <tr>
+            <td>12號 禮拜日 團體商務代言直播-冰紅茶 天貓</td>
+          </tr>
+          <tr>
+            <td>13號 禮拜ㄧ 嚴浩翔EP單曲另外4首歌 0點一起上線到音樂平台</td>
+          </tr>
+          <tr>
+            <td>18號 禮拜六 家族新年音樂會-有時團</td>
+          </tr>
+          <tr>
+            <td>19號 禮拜日 家族新年音樂會-有時團</td>
+          </tr>
+          <tr>
+            <td>22號 禮拜三 團體快手直播 快手</td>
+          </tr>
+          <tr>
+            <td>23號 禮拜四 湖南小年夜晚會直播 微博</td>
+          </tr>
+          <tr>
+            <td>24號 禮拜五 網路視聽盛典直播-有時團 抖音</td>
+          </tr>
+          <tr>
+            <td>31號 禮拜五 團體B站直播 B站</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/2月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>12號 禮拜三 參重樓音樂專輯上線</td>
+            <td> 團體元宵直播 微博</td>
+          </tr>
+          <tr>
+            <td>14號 禮拜五 參重樓實體專輯開賣 QQ音樂</td>
+          </tr>
+          <tr>
+            <td>23號 禮拜日 團體專輯實體開箱直播 微博</td>
+          </tr>
+          <tr>
+            <td>24號 禮拜一 丁程鑫生日直播！ B站</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/3月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>4號 禮拜二 宋亞軒生日直播！ B站</td>
+          </tr>
+          <tr>
+            <td>24號 禮拜一 劉耀文EP第一首主打曲上線</td>
+          </tr>
+          <tr>
+            <td>31號 禮拜一 劉耀文EP完整上線</td>
+            <td> 團體商務代言直播-冰紅茶</td>
+          </tr>
+
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/4月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>12號 禮拜六 張真源生日直播！ B站</td>
+          </tr>
+          <tr>
+            <td>18號 禮拜五 賀峻霖北影節開幕式直播 微博</td>
+          </tr>
+          <tr>
+            <td>28號 禮拜一 賀峻霖新歌0點上線</td>
+          </tr>
+          <tr>
+            <td>29號 禮拜二 團體直播-聊聊新歌 微博</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/5月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>3號 禮拜六 演場會Day1 </td>
+          </tr>
+          <tr>
+            <td>4號 禮拜日 演場會Day2</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/6月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>13號 禮拜五 丁程鑫微博電影之夜 微博</td>
+          </tr>
+          <tr>
+            <td>15號 禮拜日 賀峻霖生日直播！ B站</td>
+          </tr>
+          <tr>
+            <td>17號 禮拜二 丁程鑫抖音電影奇遇夜 抖音</td>
+          </tr>
+          <tr>
+            <td>26號 禮拜四 團體LV非凡之旅直播 微博</td>
+          </tr>
+          <tr>
+            <td>28號 禮拜六 團體芭莎之夜直播 微博</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/7月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>9號 禮拜三 團體B站直播 B站</td>
+          </tr>
+          <tr>
+            <td>25號 禮拜五 演場會Day1</td>
+          </tr>
+          <tr>
+            <td>26號 禮拜六 演場會Day2</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/8月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>16號 禮拜六 嚴浩翔生日直播！ B站</td>
+          </tr>
+          <tr>
+            <td>20號 禮拜三 演場會Day1</td>
+          </tr>
+          <tr>
+            <td>21號 禮拜四 演場會Day2</td>
+          </tr>
+          <tr>
+            <td>23號 禮拜六 演場會Day1</td>
+          </tr>
+          <tr>
+            <td>24號 禮拜日 演場會Day2</td>
+          </tr>
+          <tr>
+            <td>26號 禮拜二 團體青春芒果夜 芒果TV</td>
+          </tr>
+          <tr>
+            <td>30號 禮拜六 賀峻霖快手超級夏晚直播 快手</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/9月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>5號 禮拜五 上海冠軍演唱會音源上線 QQ音樂</td>
+          </tr>
+          <tr>
+            <td>23號 禮拜二 劉耀文生日直播 B站</td>
+          </tr>
+          <tr>
+            <td>27號 禮拜六 團體戰至巔峰總決賽直播 騰訊</td>
+          </tr>
+          <tr>
+            <td>28號 禮拜日 團體大灣區電影音樂晚會直播 抖音</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/10月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>18號 禮拜六 團體商務代言直播-一諾可可INNOCOCO 微博</td>
+          </tr>
+          <tr>
+            <td>30號 禮拜四 丁程鑫中國電影大數據榮耀之夜 微博</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/11月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>10號 禮拜ㄧ 團體雙十一瘋狂瘋狂好六夜 微博</td>
+          </tr>
+          <tr>
+            <td>15號 禮拜六 團體新歌《這一程》上線！</td>
+          </tr>
+          <tr>
+            <td>22號 禮拜六 演場會Day1</td>
+          </tr>
+          <tr>
+            <td>23號 禮拜日 演場會Day2</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+    <div class="ta r">
+      <details>
+        <summary
+          style="cursor: pointer; padding: 10px; background-color: #f2f2f2; border-radius: 5px; font-weight: bold;">
+          2025/12月 活動 點擊展開
+        </summary>
+        <table>
+          <tr>
+            <td>12號 馬嘉祺23歲生日直播！ B站</td>
+          </tr>
+          <tr>
+            <td>20號 禮拜六 團體鴻蒙星光盛典直播 B站、抖音 </td>
+          </tr>
+          <tr>
+            <td>21號 禮拜日 星光大賞直播 微博 </td>
+          </tr>
+          <tr>
+            <td>22號 禮拜一 團體新歌《冬日來信》上線！ </td>
+          </tr>
+          <tr>
+            <td>23號 禮拜二 團體今年年末驚喜直播 高會 </td>
+          </tr>
+          <tr>
+            <td>24號 禮拜三 商務代言直播-優酸乳 拼多多 </td>
+          </tr>
+          <tr>
+            <td>25號 禮拜四 紀錄片《光輝歲月》-愛你愛我 </td>
+          </tr>
+          <tr>
+            <td>26號 禮拜五 家族新年音樂會-有時團 </td>
+          </tr>
+          <tr>
+            <td>28號 禮拜日 家族新年音樂會-有時團 </td>
+          </tr>
+          <tr>
+            <td>31號 禮拜三 團體湖南跨年演唱會 微博</td>
+          </tr>
+        </table>
+      </details>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous">
+    </script>
+
+
+
+</body>
+
+</html>

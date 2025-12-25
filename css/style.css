@@ -1,0 +1,101 @@
+body {
+  background-color: rgb(248, 236, 209);
+}
+
+img {
+  width: 400px;
+  height: 600px;
+}
+
+.logo {
+  width: 120px;
+  height: 80px;
+  border-radius: 20% 30%;
+}
+
+.font {
+  color: #000;
+  font-size: 30px;
+}
+
+.ta {
+  margin: 150px;
+}
+
+.r {
+  margin: 0px 150px;
+}
+
+.j {
+  margin: 120px;
+}
+
+/* 設定卡片初始狀態 */
+.hover-card {
+  width: 18rem;
+  height: 18rem;
+  /* 讓高度隨內容增長，或維持 18rem */
+  min-height: 18rem;
+  transition: all 0.3s ease-in-out;
+  /* 讓所有變化都有平滑動畫 */
+  cursor: pointer;
+  border: none;
+  /* 如果想要更現代感，可以拿掉邊框 */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  /* 初始微陰影 */
+}
+
+/* 滑鼠滑過的效果 */
+.hover-card:hover {
+  /* 1. 向上浮動 12 像素 */
+  transform: translateY(-12px);
+
+  /* 2. 陰影變深、變模糊，產生高度感 */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+
+  /* 3. (可選) 讓卡片稍微放大 2% */
+  /* transform: translateY(-12px) scale(1.02); */
+}
+
+/* 確保圖片在卡片內不會跑版 */
+.hover-card .card-img-top {
+  transition: transform 0.5s ease;
+}
+
+.y {
+  background-color: yellow;
+}
+
+/* 1. 設定外層容器為 Flex 模式 */
+.card-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  /* 允許換行 */
+  gap: 30px;
+  /* 設定卡片與卡片之間的間距為 30px */
+  padding: 20px;
+}
+
+/* 2. 設定卡片寬度 */
+.card-wrapper .card {
+  /* 公式：(100% 總寬 - 30px * 3個間距) / 4個卡片 
+     移除你原本 HTML 裡的 width: 18rem
+  */
+  flex: 0 0 calc((100% - 30px * 3) / 4);
+
+  height: auto;
+  /* 建議高度設為 auto 讓內容撐開，或是固定高度 */
+  min-height: 20rem;
+  /* 如果你想維持大概的高度 */
+  overflow: hidden;
+  /* 確保圖片不超出圓角 */
+}
+
+/* 3. 確保圖片寬度填滿卡片 */
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  /* 固定圖片高度，避免圖片大小不一導致排版混亂 */
+  object-fit: cover;
+  /* 裁切圖片以填滿空間 */
+}

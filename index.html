@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星粉中心</title>
+  <link rel="shortcut icon" href="img/1766637275357.png" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light  fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="">
+        <img src="img/star_pink_center_cropped_tight.png" alt="Logo" class="d-inline-block align-text-top logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">關於本站</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              更多資訊
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="sup.html">行程</a></li>
+              <li><a class="dropdown-item" href="journey.html">應援統整</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled">關鍵字查詢</a>
+          </li>
+        </ul>
+        <form class="d-flex" onsubmit="event.preventDefault(); executeSearch();">
+          <input id="mySearchInput" class="form-control me-2" type="search" placeholder="輸入名字" aria-label="Search">
+          <button class="btn btn-outline-success" type="button" onclick="executeSearch()">搜尋</button>
+        </form>
+
+        <script>
+          function executeSearch() {
+            // 1. 取得輸入框的文字
+            const query = document.getElementById('mySearchInput').value;
+
+            if (query.trim() === "") {
+              alert("請輸入要搜尋的文字！");
+              return;
+            }
+
+            // 2. 使用 window.find 搜尋頁面文字
+            // 參數依序為：字串, 是否區分大小寫, 是否向後搜尋
+            const found = window.find(query);
+
+            if (!found) {
+              alert("在本頁面中找不到該內容。");
+            }
+          }
+        </script>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="container">
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+          aria-label="Slide 4"></button>
+
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="2000">
+          <img src="img/s2.png" class="d-block w-100 se" alt="..." width="250px" height="400px">
+          <div class="carousel-caption d-none d-md-block d font">
+            <h3>應援打卡彙整</h3>
+            <p>線下打卡擔心找不到資訊嗎!我們幫你整理好了!下滑了解詳情</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="img/s1.png" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block font">
+            <h3>熱門新聞</h3>
+            <p>近期娛樂新聞推薦，讓你立即了解熱門資訊</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="img/cake.png" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block font">
+            <h3>活動行事曆</h3>
+            <p>提供專屬於你的追星行事曆，偶像每一個活動永不缺席！</p>
+          </div>
+        </div>
+
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="img/s3.png" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block font">
+            <h3>粉絲交流區</h3>
+            <p>提供各個專屬交流區塊，讓喜歡相同偶像的粉絲們，集中在一起討論偶像訊息</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <div class="card-wrapper">
+    <h1>即時資訊</h1>
+    <div class="row">
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="card" style="margin-bottom: 50px">
+          <img src="img/mayday.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">五月天 [ 回到那一天 ] 25週年巡迴演唱會</h5>
+            <p class="card-text">演出地點｜臺中洲際棒球場</p>
+            <a href="https://tixcraft.com/activity/detail/25_mayday_c" class="btn btn-primary" target="_blank">前往查看</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="card" style="margin-bottom: 50px">
+          <img src="img/JOLIN.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">JOLIN 蔡依林 PLEASURE世界巡迴演唱會 TAIPEI 2025-2026</h5>
+            <p class="card-text">演出地點：臺北大巨蛋</p>
+            <a href="https://dometw.kktix.cc/events/af37853b" class="btn btn-primary" target="_blank">前往查看</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="card" style="margin-bottom: 50px">
+          <img src="img/twice.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">TWICE＜THIS IS FOR＞WORLD TOUR IN TAIPEI</h5>
+            <p class="card-text">演出地點：臺北大巨蛋</p>
+            <a href="https://tixcraft.com/activity/detail/26_twice" class="btn btn-primary" target="_blank">前往查看</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="card" style="margin-bottom: 50px">
+          <img src="img/babymonster.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <h5 class="card-title">BABYMONSTER "LOVE MONSTERS" ASIA FAN CONCERT 台北站</h5>
+            <p class="card-text">演出地點: 台北小巨蛋</p>
+            <a href="https://superdome.kktix.cc/events/9cc535ef" class="btn btn-primary" target="_blank">前往查看</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="r">
+    <h1>粉絲交流區</h1>
+    <hr>
+    <form id="love" action="#" method="post">
+      <table>
+        <tr>
+          <td>你的名字：<textarea name="name" rows="1" cols="10" required></textarea>
+            <small>可用暱稱</small>
+          </td>
+        </tr>
+        <tr>
+          <td>想說的話：</td>
+        </tr>
+        <tr>
+          <td><textarea name="talk" rows="4" cols="40" required></textarea></td>
+        </tr>
+
+      </table>
+      <input type="reset" value="清除重填">
+      <button type="button" onclick="showAlert()">送出</button>
+
+      <script>
+        function showAlert() {
+          // 彈出提示視窗
+          alert("已成功送出！感謝你的回覆！");
+
+          // 這裡可以加入你後續想執行的程式碼，例如清空輸入框
+          console.log("按鈕已點擊，頁面保持原樣。");
+        }
+      </script>
+    </form>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
